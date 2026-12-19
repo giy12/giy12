@@ -1,6 +1,6 @@
 <div align="center">
 
-# Giyanto Wijaya
+# Giyanto
 
 **Full-Stack Engineer · I build and ship SaaS products, end to end**
 
