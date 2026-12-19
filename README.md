@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Giyanto Wijaya
+# 👋 Hi, I'm Giyanto W.
 
 ### Full-Stack Developer | Backend Engineer | Software Engineer
 
